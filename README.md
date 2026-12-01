@@ -35,7 +35,7 @@ Submitted as an [Independent Publisher](https://learn.microsoft.com/en-us/connec
 
 ## Prerequisites
 
-You need a kwtSMS account with API access enabled. [Sign up at kwtsms.com](https://www.kwtsms.com).
+You need a kwtSMS account with API access enabled. [Sign up at kwtsms.com](https://www.kwtsms.com/cportal/signup/?utm_source=mspowerautomate&utm_medium=readme&utm_campaign=integrations).
 
 ## Obtaining Credentials
 
